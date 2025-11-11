@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="flex h-screen">
+      <div class="w-1/2 relative">
+        <div class="flex flex-col bg-white-500 h-full items-center justify-center w-full absolute right-0">
+            <div class="p-10 bg-white "></div>
+                <div class="p-10 bg-white shadow-xl border-0 rounded-lg w-full max-w-md" style="box-shadow: 15px 0 15px -3px rgba(0,0,0,0.1);">
+
+                <h1 class="text-center font-bold text-3xl mt-1">Login page</h1>
+                <p class="text-center at-5 my-3">Start your journey by signing in or make your account if you haven't!</p>
+                </p>
+
+                <form action="" class="flex flex-col">
+                    <div class="my-1">
+                        <label for="email" class="font-bold ">E-Mail</label>
+                        <input 
+                        type="email"
+                        name="email"
+                        id="email"
+                        placeholder="yourmail@example.com"
+                        class="w-full border border-gray-300 p-1"
+                        />
+                        </div>
+
+                          <div class="my-2">
+                        <label for="password" class="font-bold ">Password</label>
+                        <input 
+                        type="password"
+                        name="password"
+                        id="password"
+                        placeholder="Your Password"
+                        class="w-full border border-gray-300 p-2"
+                        />
+                    </div>
+                    <button type="submit" class="bg-blue-500 text-white w-full py-3 mb-4 hover:bg-gray-800 hover:text-white transition-all cursor-pointer">
+                        SIGN IN 
+                    </button>
+                </form>
+                <a
+                type="submit" 
+                class="block w-full py-3 border border-gray-950 text-center cursor-pointer mt-1  hover:bg-gray-800 hover:text-white transition-all"
+                >
+                        SIGN UP
+                </a>
+                <div class="w-full text-center mt-3">
+                  <a href="" class="text-center text-blue-600 w-full"
+                >Password?</a
+                
+                >
+                </div>
+            </div>
+          </div>
+         </div>
+         <div class="w-1/2 bg-[url('assets/BGS.jpg')] bg-cover bg-no-repeat bg-center">
+            <div class="w-full h-full backdrop-brightness-50 flex flex-col justify-center align-middle items-center text-center">
+
+                <div class="lg:w-9/12 w-11/12">
+                <h1 class="text-5xl text-white">Hello & Welcome!</h1>
+                <p class="mt-10 text-white">
+               Welcome to "The Personal Space", finds out and explore what you really are .
+            </p>
+            </div>
+            </div>
+        </div>
+        </div>
+
+</body>
+</html>
